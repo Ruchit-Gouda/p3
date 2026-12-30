@@ -1,0 +1,7 @@
+name=input("Enter your name: ")
+eid=input("Enter your employee ID: ")
+phone=input("Enter your phone number: ")
+print("Employee Details:")
+print("Name:", name)    
+print("Employee ID:", eid)
+print("Phone Number:", phone)
